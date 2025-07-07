@@ -1,8 +1,8 @@
 Welcome to the AnyDevLibrary wiki!
 
 This library is documented by two different sources:
-1. Javadoc
-2. This wiki
+1. This wiki - simple hand-made pages
+2. Javadoc - automated documentation of every aspect of the library
 
 ## Javadoc
 You can access the [full `Javadoc` here](https://benjaminschumann.github.io/AnyDevLibrary/javadoc/anydev/package-summary.html ).
